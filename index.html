@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adarya Yoga Coaching</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --primary:#5f7c6a;
+      --accent:#a3b18a;
+      --bg:#f7f7f2;
+      --text:#1f2d2f;
+    }
+
+    *{margin:0;padding:0;box-sizing:border-box}
+
+    body{
+      font-family:'Inter',sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+
+    h1,h2,h3{font-family:'Playfair Display',serif}
+
+    section{padding:70px 20px;max-width:1100px;margin:auto}
+
+    /* Minimal Header */
+    .topbar{
+      text-align:center;
+      padding:10px;
+      font-family:'Playfair Display',serif;
+      font-weight:500;
+      background:#fff;
+      box-shadow:0 2px 6px rgba(0,0,0,0.05);
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    .btn{
+      padding:12px 24px;
+      background:var(--primary);
+      color:white;
+      text-decoration:none;
+      border-radius:30px;
+      display:inline-block;
+      font-weight:500;
+      transition:0.3s;
+    }
+
+    .btn:hover{background:var(--accent)}
+
+    /* HERO */
+    .hero{
+      min-height:60vh;
+      padding:80px 20px 40px;
+      background:url('https://images.unsplash.com/photo-1593810450967-f9c42742e326') center/cover no-repeat;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+    }
+
+    .hero-content{
+      background:rgba(0,0,0,0.45);
+      padding:35px;
+      border-radius:14px;
+      color:white;
+      max-width:700px;
+      animation:fadeInUp 0.8s ease;
+    }
+
+    .hero h1{font-size:34px;margin-bottom:12px}
+    .hero p{font-size:17px;margin-bottom:18px}
+
+    @keyframes fadeInUp{
+      from{opacity:0;transform:translateY(25px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+
+    /* GRID */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      padding:28px;
+      border-radius:16px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.05);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-6px);
+    }
+
+    .price{
+      font-size:24px;
+      color:var(--primary);
+      margin:10px 0;
+    }
+
+    .highlight{
+      border:2px solid var(--primary);
+    }
+
+    /* CTA */
+    .cta{
+      background:var(--primary);
+      color:white;
+      text-align:center;
+      border-radius:14px;
+      padding:60px 20px;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      font-size:14px;
+    }
+
+    .whatsapp{
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#25D366;
+      color:white;
+      padding:14px 18px;
+      border-radius:50px;
+      text-decoration:none;
+    }
+
+    /* Mobile Optimization */
+    @media(max-width:768px){
+      .hero{
+        min-height:55vh;
+        padding:60px 15px 30px;
+      }
+
+      .hero h1{font-size:24px}
+      .hero p{font-size:15px}
+
+      section{padding:50px 15px}
+    }
+
+  .watermark{
+      position:relative;
+      margin-top:10px;
+    }
+
+    .watermark img{
+      width:100%;
+      border-radius:10px;
+      display:block;
+    }
+
+    .watermark::after{
+      content:"Adarya Yoga Coaching";
+      position:absolute;
+      top:50%;
+      left:50%;
+      transform:translate(-50%,-50%) rotate(-20deg);
+      font-size:28px;
+      color:rgba(0,0,0,0.25);
+      font-weight:600;
+      pointer-events:none;
+      white-space:nowrap;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="topbar">Adarya Yoga Coaching</div>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Fix Stiffness. Reduce Pain. Become Flexible in 30 Days.</h1>
+    <p>Personalized yoga coaching for kids, homemakers & working professionals.</p>
+    <a href="https://calendar.app.google/LhBJRJPDFuYWeJKT6" class="btn">Book Your First Session</a>
+  </div>
+</section>
+
+<section>
+  <h2>Why Adarya Yoga?</h2>
+  <p style="margin-top:15px;max-width:700px;">
+    Most people struggle with stiffness, back pain, and lack of flexibility because they follow generic workouts.
+    Adarya Yoga provides structured, personalized sessions to help you move better, reduce pain, and build long-term strength.
+  </p>
+</section>
+
+<section>
+  <h2>Choose Your Program</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Kids Program</h3>
+      <div class="price">₹1200 / month</div>
+      <p>12 Classes (Fri, Sat, Sun)</p>
+      <p>4:00 PM - 5:00 PM</p>
+    </div>
+
+    <div class="card highlight">
+      <h3>Home Makers</h3>
+      <div class="price">₹1500 / month</div>
+      <p>12 Classes (Mon, Wed, Fri)</p>
+      <p>10:30 AM - 11:30 AM</p>
+    </div>
+
+    <div class="card">
+      <h3>Working Professionals</h3>
+      <div class="price">₹1500 / month</div>
+      <p>8 Sessions / month</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Who This Is For</h2>
+  <div class="grid">
+  
+	<div class="card">
+      <h3>Kids</h3>
+      <p>Improve flexibility, posture, and discipline early.</p>
+    </div>
+
+    
+
+    <div class="card">
+      <h3>Home Makers</h3>
+      <p>Low energy, weight gain, and restarting fitness safely.</p>
+    </div>
+
+    <div class="card">
+      <h3>Working Professionals</h3>
+      <p>Back pain, stiffness, posture issues from long sitting hours.</p>
+    </div>
+	
+	
+
+  </div>
+</section>
+
+<section>
+  <h2>Real Results</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Arudhra (Kids)</h3>
+      <p>
+        "My daughter's flexibility and concentration improved significantly after 12 months.
+        She also participated in a world record event and received certification."
+      </p>
+      <div class="watermark">
+        <img src="Arudhraa Yoga world record.png" alt="Certificate">
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Iswarya (Home Maker)</h3>
+      <p>
+        "My sugar levels reduced, my back pain improved, and I feel more energetic daily."
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Limited Slots Available</h2>
+  <p>Book now and start your transformation.</p>
+  <a href="https://calendar.app.google/LhBJRJPDFuYWeJKT6" class="btn">Book via Google Calendar</a>
+</section>
+
+<footer>
+  <p>© 2026 Adarya Yoga Coaching</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/916383406382?text=Hi%20I%20want%20to%20join%20Adarya%20Yoga">Chat</a>
+
+</body>
+</html>
